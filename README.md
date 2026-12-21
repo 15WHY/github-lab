@@ -19,4 +19,9 @@ Git 记录历史，GitHub 让我和别人一起协作。
 
 - [x] 注册 GitHub 账号
 - [x] 创建第一个仓库
-- [ ] 完成第一次提交
+- [x] 完成第一次提交
+
+## 学习记录
+
+- 2026-12-22：完成第一次 commit 和 push。
+- 现在我在 `readme-update` 分支上练习 Pull Request。
